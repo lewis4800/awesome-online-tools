@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "KoraKit Etsy Fee Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/etsy-fee-calculator.html",
+    "description": "Etsy 2026 fee calculator with listing, transaction, processing and Offsite Ads fees, net profit and a recommended price for a target margin. No signup.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
