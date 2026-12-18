@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "KoraKit 1099 Quarterly Tax Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/1099-tax-calculator.html",
+    "description": "Estimates 2026 federal income tax, self-employment tax and the IRS safe-harbor quarterly payment in the browser, with no signup.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
