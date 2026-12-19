@@ -2283,6 +2283,14 @@
     "featured": false
   },
   {
+    "name": "KoraKit Homebuyer Cash-to-Close Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/homebuyer-cash-to-close-calculator.html",
+    "description": "Calculates cash to close, monthly principal, interest, taxes, insurance and PMI, and when PMI drops off for first-time buyers.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
