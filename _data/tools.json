@@ -2283,6 +2283,14 @@
     "featured": false
   },
   {
+    "name": "KoraKit Import Tariff & Landed Cost Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/import-tariff-landed-cost-calculator.html",
+    "description": "Adds freight, insurance, duty, MPF, HMF, brokerage and 3PL intake to FOB, then shows landed cost, FBA margin and tariff shock.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
