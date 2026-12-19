@@ -2291,6 +2291,14 @@
     "featured": false
   },
   {
+    "name": "KoraKit TikTok Shop Margin Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/tiktok-shop-margin-calculator.html",
+    "description": "Shows TikTok Shop net profit per unit after referral fee, affiliate commission, FBT shipping, ad ROAS and refunds, plus break-even ROAS.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
