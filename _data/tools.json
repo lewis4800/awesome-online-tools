@@ -2283,6 +2283,14 @@
     "featured": false
   },
   {
+    "name": "KoraKit SaaS Unit Economics & Runway Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/saas-unit-economics-runway-calculator.html",
+    "description": "Calculates ARPA, LTV, LTV:CAC, CAC payback, NRR, Rule of 40, net burn, months of runway and the MRR that breaks even.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
