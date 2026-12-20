@@ -2811,6 +2811,14 @@
     "featured": false
   },
   {
+    "name": "KoraKit Airbnb STR Tax & Depreciation Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/airbnb-str-tax-depreciation-calculator.html",
+    "description": "Models 27.5-year rental depreciation against cost segregation, then estimates Schedule E income or loss and year-one tax savings.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
